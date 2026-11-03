@@ -11,20 +11,24 @@
   Exploring Software Engineering, AI/ML, and Open Source.
 </p>
 
----
 
-<h2 align="center">GitHub Statistics</h2>
+## 📊 GitHub Statistics
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Gowri369271&show_icons=true&theme=tokyonight&rank_icon=github"
+    src="https://github-readme-stats.vercel.app/api?username=Gowri369271&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400"
+    alt="GitHub Statistics"
     height="180"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gowri369271&layout=compact&theme=tokyonight"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gowri369271&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400"
+    alt="Top Languages"
     height="180"
   />
 </p>
+
+
+---
 
 ---
 
